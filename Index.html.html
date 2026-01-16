@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Hours - Professional Cleaning Services for ADNOC Housing</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Base Styles & Color Palette */
+        :root {
+            --primary-green: #4CAF50;
+            --dark-green: #388E3C;
+            --light-green: #C8E6C9;
+            --dark-gray: #333333;
+            --medium-gray: #666666;
+            --light-gray: #F5F5F5;
+            --white: #FFFFFF;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --radius: 8px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+        }
+
+        h1, h2, h3, h4, h5, h6{
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark-gray);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-green);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: var(--radius);
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-green);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--dark-green);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-green);
+            border: 2px solid var(--primary-green);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-green);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+         .logo-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 5px;
+        }
+        .logo-img img {
+            height: 100%;
+            width: auto;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text h1 {
+            font-size: 2rem;
+            margin-bottom: 0;
+            color: var(--dark-gray);
+            line-height: 1;
+        }
+
+        .logo span {
+            color: var(--primary-green);
+        }
+
+
+        .logo-text .tagline {
+            font-size: 1.1rem;
+            color: black;
+            margin-top: .5px;
+            font-weight: 400;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: var(--transition);
+            font-size: 1.05rem;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-green);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--dark-gray);
+            cursor: pointer;
+        }
+
+
+        /* Hero Section */
+      .hero {
+    
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('./images/my\ image.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    padding: 180px 0 100px;
+    text-align: center;
+}
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background-color: var(--light-gray);
+            padding: 25px 0;
+        }
+
+        .trust-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .trust-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .trust-item i {
+            font-size: 2.2rem;
+            color: var(--primary-green);
+            margin-bottom: 10px;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-content {
+            padding: 25px;
+        }
+
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .service-content p {
+            margin-bottom: 20px;
+            color: var(--medium-gray);
+        }
+
+        .service-price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        .service-price span {
+            font-size: 1rem;
+            font-weight: normal;
+            color: var(--medium-gray);
+        }
+
+        /* Quote Calculator */
+        .quote-section {
+            background-color: var(--light-gray);
+        }
+
+        .quote-box {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: var(--shadow);
+        }
+
+        .quote-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group select, 
+        .form-group input {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ddd;
+            border-radius: var(--radius);
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+        }
+
+        .quote-result {
+            background-color: var(--light-green);
+            padding: 25px;
+            border-radius: var(--radius);
+            text-align: center;
+            margin-top: 30px;
+            grid-column: span 2;
+        }
+
+        .quote-result h3 {
+            margin-bottom: 10px;
+        }
+
+        .estimated-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin: 10px 0;
+        }
+
+        /* Testimonials */
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+            display: none;
+        }
+
+        .testimonial.active {
+            display: block;
+        }
+
+        .testimonial-text {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .testimonial-text:before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--light-green);
+            position: absolute;
+            top: -35px;
+            left: -25px;
+            font-family: Georgia, serif;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--dark-gray);
+        }
+
+        .testimonial-location {
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+        }
+
+        .slider-controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+            gap: 10px;
+        }
+
+        .slider-btn {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #ddd;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-btn.active {
+            background-color: var(--primary-green);
+        }
+
+        /* Booking Form Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            width: 90%;
+            max-width: 600px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 40px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-size: 1.8rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--medium-gray);
+        }
+
+        .booking-progress {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .booking-progress:before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #eee;
+            z-index: 1;
+        }
+
+        .progress-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 2;
+            position: relative;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #eee;
+            color: var(--medium-gray);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .progress-step.active .step-number {
+            background-color: var(--primary-green);
+            color: var(--white);
+        }
+
+        .step-label {
+            font-size: 0.85rem;
+            color: var(--medium-gray);
+        }
+
+        .progress-step.active .step-label {
+            color: var(--primary-green);
+            font-weight: 500;
+        }
+
+        .booking-step {
+            display: none;
+        }
+
+        .booking-step.active {
+            display: block;
+        }
+
+        .package-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .package-option {
+            border: 2px solid #eee;
+            border-radius: var(--radius);
+            padding: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .package-option:hover {
+            border-color: var(--primary-green);
+        }
+
+        .package-option.selected {
+            border-color: var(--primary-green);
+            background-color: rgba(76, 175, 80, 0.05);
+        }
+
+        .package-option h4 {
+            margin-bottom: 10px;
+        }
+
+        .package-price {
+            font-weight: 700;
+            color: var(--primary-green);
+            font-size: 1.3rem;
+            margin-top: 10px;
+        }
+
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            gap: 15px;
+            margin: 20px 0 30px;
+        }
+
+        .payment-method {
+            border: 2px solid #eee;
+            border-radius: var(--radius);
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .payment-method:hover {
+            border-color: var(--primary-green);
+        }
+
+        .payment-method.selected {
+            border-color: var(--primary-green);
+            background-color: rgba(76, 175, 80, 0.05);
+        }
+
+        .payment-method i {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--medium-gray);
+        }
+
+        .booking-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-gray);
+            color: var(--white);
+            padding: 70px 0 30px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: var(--white);
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            color: #bbb;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--primary-green);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary-green);
+            transform: translateY(-3px);
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 14px;
+            border: none;
+            border-radius: var(--radius) 0 0 var(--radius);
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .newsletter-form button {
+            background-color: var(--primary-green);
+            color: var(--white);
+            border: none;
+            padding: 0 20px;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            background-color: var(--dark-green);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #bbb;
+            font-size: 0.9rem;
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+            z-index: 100;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .quote-form {
+                grid-template-columns: 1fr;
+            }
+            
+            .quote-result {
+                grid-column: span 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                background-color: var(--white);
+                flex-direction: column;
+                text-align: center;
+                padding: 20px 0;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                transition: var(--transition);
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .nav-menu li {
+                margin: 15px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .logo-img {
+                 width: 50px;
+                height: 50px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .package-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .trust-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .trust-item {
+                margin-bottom: 20px;
+            }
+            
+            .modal-content {
+                padding: 30px 20px;
+            }
+            
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.6rem;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .logo-img {
+                height: 45px;
+            }
+            .logo-tagline {
+                font-size: 10rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-img">
+                   <img src="./images/Logo.png" alt="A descriptive text of the photo">   
+                </div>
+                
+                  <div class="logo-text">
+                     <h1>Green<span> Hours</span></h1>
+                    <p class="tagline">Buildings cleaning services</p>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#quote">Instant Quote</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="btn btn-primary" id="bookNowHeader">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" img src="./images/my image.jpg" alt="Description of image">
+         <div class="container">
+            <h1>A Sparkling Clean Home, Without the Stress</h1>
+            <p>Professional & Disciplined Cleaning Services tailored for ADNOC Housing Communities in Al Dannah.</p>
+            <div class="hero-btns">
+                <a href="#" class="btn btn-primary" id="bookNowHero">Book Your Cleaning</a>
+                <a href="https://wa.me/971547405169" target="_blank" class="btn btn-secondary">
+                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container trust-container">
+            <div class="trust-item">
+                <i class="fas fa-star"></i>
+                <h3>4.9/5 Customer Rating</h3>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Fully Insured & Verified Staff</h3>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-leaf"></i>
+                <h3>Eco-Friendly Chemicals</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Professional cleaning solutions for every need</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('./Images/deeep.png');"></div>
+                    <div class="service-content">
+                        <h3>Deep Cleaning</h3>
+                        <p>Perfect for Move-in/Move-out. Comprehensive cleaning of every corner including windows, vents, and hard-to-reach areas.</p>
+                        <div class="service-price">Starting from <span>350 AED</span></div>
+                        <a href="#" class="btn btn-primary book-service" data-service="deep-cleaning">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('./Images/hourly-clean.png');"></div>
+                    <div class="service-content">
+                        <h3>Hourly Service</h3>
+                        <p>Flexible cleaning at your convenience. Perfect for regular maintenance or specific cleaning tasks.</p>
+                        <div class="service-price">40 AED <span>/ hour</span></div>
+                        <a href="#" class="btn btn-primary book-service" data-service="hourly-service">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('./Images/deep-cleaning.jpg');"></div>
+                    <div class="service-content">
+                        <h3>Monthly Packages</h3>
+                        <p>Stress-free recurring cleaning with scheduled visits. Save 15% compared to one-time bookings.</p>
+                        <div class="service-price">Starting from <span>280 AED / month</span></div>
+                        <a href="#" class="btn btn-primary book-service" data-service="monthly-packages">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('./Images/Post-Vacation-Refresh.jpg');"></div>
+                    <div class="service-content">
+                        <h3>Post-Vacation Refresh</h3>
+                        <p>Special air-out and sanitization service after your vacation. Includes deep sanitization and fresh linen setup.</p>
+                        <div class="service-price">Starting from <span>300 AED</span></div>
+                        <a href="#" class="btn btn-primary book-service" data-service="post-vacation">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instant Quote Calculator -->
+    <section class="quote-section" id="quote">
+        <div class="container">
+            <div class="section-title">
+                <h2>Instant Quote Calculator</h2>
+                <p>Get an estimate for your cleaning service in seconds</p>
+            </div>
+            
+            <div class="quote-box">
+                <div class="quote-form">
+                    <div class="form-group">
+                        <label for="homeType">Home Type</label>
+                        <select id="homeType">
+                            <option value="studio">Studio Apartment</option>
+                            <option value="1br">1-Bedroom Villa</option>
+                            <option value="2br" selected>2-Bedroom Villa</option>
+                            <option value="3br">3-Bedroom Villa</option>
+                            <option value="4br">4-Bedroom Villa</option>
+                            <option value="5br">5-Bedroom Villa</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="serviceType">Service Type</label>
+                        <select id="serviceType">
+                            <option value="general">General Cleaning</option>
+                            <option value="deep" selected>Deep Cleaning</option>
+                            <option value="postvacation">Post-Vacation Refresh</option>
+                            <option value="movein">Move-in/Move-out</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="frequency">Frequency</label>
+                        <select id="frequency">
+                            <option value="one-time">One-time</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="biweekly">Bi-weekly</option>
+                            <option value="monthly" selected>Monthly</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="areaSize">Approximate Area (sq. ft.)</label>
+                        <input type="number" id="areaSize" value="1500" min="500" max="10000">
+                    </div>
+                    
+                    <div class="quote-result">
+                        <h3>Estimated Price</h3>
+                        <div class="estimated-price" id="estimatedPrice">450 AED</div>
+                        <p>Final price may vary based on specific requirements</p>
+                        <button class="btn btn-primary" id="confirmBooking">Confirm Booking</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" style="background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Green Hours</h2>
+                <p>Defining Excellence in Home Care</p>
+            </div>
+            
+            <div style="text-align: center; margin-bottom: 40px;">
+                <img src="./images/Logo.png" alt="Green Hours Logo" style="height: 120px; width: auto; margin-bottom: 30px;">
+                <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto 30px;">
+                    At <strong>Green Hours</strong>, we believe that a clean home is the foundation of a happy, healthy life. 
+                    Established with a vision to bring a new level of discipline and detail to the cleaning industry, 
+                    we have become the preferred choice for residents across the <strong>ADNOC Housing communities</strong> 
+                    and the wider Western Region.
+                </p>
+                <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto;">
+                    We aren't just another cleaning company. We are a team of dedicated professionals who understand 
+                    that your home is your sanctuary.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3><i class="fas fa-home" style="color: var(--primary-green); margin-right: 10px;"></i> ADNOC Specialists</h3>
+                        <p>We know the villa layouts and housing standards of the region perfectly, ensuring every corner is meticulously maintained.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3><i class="fas fa-user-shield" style="color: var(--primary-green); margin-right: 10px;"></i> Disciplined Staff</h3>
+                        <p>No dragging furniture, no noise, and strict PPE compliance. Our team respects your privacy and property.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3><i class="fas fa-check-circle" style="color: var(--primary-green); margin-right: 10px;"></i> Quality Guaranteed</h3>
+                        <p>If you aren't happy with our service, we re-clean for free. We follow a 20-point quality checklist for every job.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Customer Testimonials</h2>
+                <p>What our clients say about our services</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-text">
+                           The best move-in deep clean I've had in Ruwais. The team was professional and the window tracks were spotless!
+                    </div>
+                    <div class="testimonial-author">Sree Krishna .</div>
+                    <div class="testimonial-location">Ghayathi Resident</div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                           I've been using their monthly package for 6 months now. Always punctual, thorough, and respectful of our home. Highly recommend!
+                    </div>
+                    <div class="testimonial-author">Gorje.</div>
+                    <div class="testimonial-location">ADNOC Housing, Al Dhannah</div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                           After our vacation, we returned to a perfectly clean home. The post-vacation service is worth every dirham. Thank you Green Hours!
+                    </div>
+                    <div class="testimonial-author">Amal Mathew.</div>
+                    <div class="testimonial-location">Shuwehath</div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn active" data-index="0"></button>
+                    <button class="slider-btn" data-index="1"></button>
+                    <button class="slider-btn" data-index="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            
+            <div class="booking-progress">
+                <div class="progress-step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Service</div>
+                </div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Date & Time</div>
+                </div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Details</div>
+                </div>
+                <div class="progress-step" data-step="4">
+                    <div class="step-number">4</div>
+                    <div class="step-label">Payment</div>
+                </div>
+            </div>
+            
+            <!-- Step 1: Service Selection -->
+            <div class="booking-step active" id="step1">
+                <h3>Select Your Cleaning Service</h3>
+                <p>Choose the service that best fits your needs</p>
+                
+                <div class="package-options">
+                    <div class="package-option selected" data-package="deep-cleaning">
+                        <h4>Deep Cleaning</h4>
+                        <p>Comprehensive cleaning including windows, vents, and hard-to-reach areas.</p>
+                        <div class="package-price">From 350 AED</div>
+                    </div>
+                    
+                    <div class="package-option" data-package="hourly-service">
+                        <h4>Hourly Service</h4>
+                        <p>Flexible cleaning at 40 AED per hour. Minimum 3 hours.</p>
+                        <div class="package-price">40 AED/hour</div>
+                    </div>
+                    
+                    <div class="package-option" data-package="monthly-package">
+                        <h4>Monthly Package</h4>
+                        <p>Weekly or bi-weekly scheduled cleaning. Save 15%.</p>
+                        <div class="package-price">From 280 AED/month</div>
+                    </div>
+                    
+                    <div class="package-option" data-package="post-vacation">
+                        <h4>Post-Vacation Refresh</h4>
+                        <p>Special sanitization and air-out service after vacation.</p>
+                        <div class="package-price">From 300 AED</div>
+                    </div>
+                </div>
+                
+                <div class="booking-navigation">
+                    <button class="btn btn-secondary" id="nextStep1">Next: Date & Time</button>
+                </div>
+            </div>
+            
+            <!-- Step 2: Date & Time Selection -->
+            <div class="booking-step" id="step2">
+                <h3>Select Date & Time</h3>
+                <p>Choose when you'd like us to clean</p>
+                
+                <div class="form-group">
+                    <label for="bookingDate">Preferred Date</label>
+                    <input type="date" id="bookingDate" min="">
+                </div>
+                
+                <div class="form-group">
+                    <label for="bookingTime">Preferred Time</label>
+                    <select id="bookingTime">
+                        <option value="8-11">8:00 AM - 11:00 AM</option>
+                        <option value="11-2">11:00 AM - 2:00 PM</option>
+                        <option value="2-5">2:00 PM - 5:00 PM</option>
+                        <option value="5-8">5:00 PM - 8:00 PM</option>
+                    </select>
+                </div>
+                
+                <div class="booking-navigation">
+                    <button class="btn btn-secondary" id="prevStep2">Back</button>
+                    <button class="btn btn-primary" id="nextStep2">Next: Your Details</button>
+                </div>
+            </div>
+            
+            <!-- Step 3: Personal Details -->
+            <div class="booking-step" id="step3">
+                <h3>Your Details</h3>
+                <p>Please provide your contact information</p>
+                
+                <div class="form-group">
+                    <label for="customerName">Full Name</label>
+                    <input type="text" id="customerName" placeholder="Your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" placeholder="05x xxx xxxx">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customerEmail">Email Address</label>
+                    <input type="email" id="customerEmail" placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customerAddress">Address</label>
+                    <textarea id="customerAddress" rows="3" placeholder="Full address including ADNOC community"></textarea>
+                </div>
+                
+                <div class="booking-navigation">
+                    <button class="btn btn-secondary" id="prevStep3">Back</button>
+                    <button class="btn btn-primary" id="nextStep3">Next: Payment</button>
+                </div>
+            </div>
+            
+            <!-- Step 4: Payment -->
+            <div class="booking-step" id="step4">
+                <h3>Payment Method</h3>
+                <p>Choose how you'd like to pay</p>
+                
+                <div class="payment-methods">
+                    <div class="payment-method selected" data-payment="cash">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <div>Cash on Arrival</div>
+                    </div>
+                    
+                    <div class="payment-method" data-payment="card">
+                        <i class="fas fa-credit-card"></i>
+                        <div>Credit/Debit Card</div>
+                    </div>
+                    
+                    <div class="payment-method" data-payment="applepay">
+                        <i class="fab fa-apple-pay"></i>
+                        <div>Apple Pay</div>
+                    </div>
+                    
+                    <div class="payment-method" data-payment="bank">
+                        <i class="fas fa-university"></i>
+                        <div>Bank Transfer</div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="termsAgree">
+                        I agree to the Terms & Conditions and Privacy Policy
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="feedbackConsent">
+                        I would like to receive feedback request after service completion
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="futureAppointment">
+                        Please remind me to schedule my next cleaning appointment
+                    </label>
+                </div>
+                
+                <div class="booking-navigation">
+                    <button class="btn btn-secondary" id="prevStep4">Back</button>
+                    <button class="btn btn-primary" id="completeBooking">Complete Booking</button>
+                </div>
+            </div>
+            
+            <!-- Booking Confirmation -->
+            <div class="booking-step" id="step5" style="display: none; text-align: center;">
+                <i class="fas fa-check-circle" style="font-size: 4rem; color: var(--primary-green); margin-bottom: 20px;"></i>
+                <h3>Booking Confirmed!</h3>
+                <p>Thank you for booking with Green Hours. We've sent a confirmation to your email.</p>
+                <p><strong>Booking ID:</strong> <span id="bookingId">GH-2026-5876</span></p>
+                <p>Our team will contact you within 24 hours to confirm your appointment.</p>
+                <button class="btn btn-primary" id="closeConfirmation">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <img src="./images/Logo.png" alt="Green Hours Logo" style="height: 100px; width: auto; filter: brightness(0) invert(1);">
+                      <div class="logo-text">
+                        <h7 style="font-size: 2rem;">Green Hours</h7>
+                        <p style="font-size: small;">Buildings cleaning services</p>
+                      </div>
+                    </div>
+                    <p>Professional cleaning services for ADNOC Housing communities in Al Dhannah, and the Western Region.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/greenhoursservice/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61579188697474"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-snapchat"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#quote">Instant Quote</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> +971 54 74 05 169</li>
+                        <li><i class="fas fa-envelope"></i> greenhoursservice@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ruwais, Abu Dhabi, UAE</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sun: 8:00 AM - 10:00 PM</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get 10% off your first clean and special offers</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Green Hours Building Cleaning Services. All rights reserved. | Designed for ADNOC Housing Communities</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/971547405169?text=Hi%20Green%20Hours,%20I'm%20interested%20in%20your%20cleaning%20services" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Instant Quote Calculator
+        const homeType = document.getElementById('homeType');
+        const serviceType = document.getElementById('serviceType');
+        const frequency = document.getElementById('frequency');
+        const areaSize = document.getElementById('areaSize');
+        const estimatedPrice = document.getElementById('estimatedPrice');
+        
+        function calculatePrice() {
+            // Base prices
+            const basePrices = {
+                studio: { general: 180, deep: 280, postvacation: 250, movein: 320 },
+                '1br': { general: 220, deep: 350, postvacation: 300, movein: 400 },
+                '2br': { general: 280, deep: 450, postvacation: 380, movein: 520 },
+                '3br': { general: 350, deep: 580, postvacation: 480, movein: 650 },
+                '4br': { general: 420, deep: 680, postvacation: 580, movein: 780 },
+                '5br': { general: 500, deep: 800, postvacation: 680, movein: 900 }
+            };
+            
+            // Frequency discounts
+            const frequencyMultipliers = {
+                'one-time': 1,
+                'weekly': 0.9,
+                'biweekly': 0.85,
+                'monthly': 0.8
+            };
+            
+            // Area size adjustment (per 100 sq ft)
+            const areaAdjustment = Math.max(0, (areaSize.value - 1500) / 100) * 20;
+            
+            const home = homeType.value;
+            const service = serviceType.value === 'general' ? 'general' : 
+                           serviceType.value === 'deep' ? 'deep' : 
+                           serviceType.value === 'postvacation' ? 'postvacation' : 'movein';
+            
+            let price = basePrices[home][service];
+            price += areaAdjustment;
+            price *= frequencyMultipliers[frequency.value];
+            
+            // Round to nearest 10
+            price = Math.round(price / 10) * 10;
+            
+            estimatedPrice.textContent = `${price} AED`;
+        }
+        
+        // Add event listeners to quote calculator inputs
+        homeType.addEventListener('change', calculatePrice);
+        serviceType.addEventListener('change', calculatePrice);
+        frequency.addEventListener('change', calculatePrice);
+        areaSize.addEventListener('input', calculatePrice);
+        
+        // Initialize calculator
+        calculatePrice();
+        
+        // Testimonial Slider
+        const testimonials = document.querySelectorAll('.testimonial');
+        const sliderBtns = document.querySelectorAll('.slider-btn');
+        let currentTestimonial = 0;
+        
+        function showTestimonial(index) {
+            testimonials.forEach(testimonial => testimonial.classList.remove('active'));
+            sliderBtns.forEach(btn => btn.classList.remove('active'));
+            
+            testimonials[index].classList.add('active');
+            sliderBtns[index].classList.add('active');
+            currentTestimonial = index;
+        }
+        
+        sliderBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const index = parseInt(btn.getAttribute('data-index'));
+                showTestimonial(index);
+            });
+        });
+        
+        // Auto-rotate testimonials every 5 seconds
+        setInterval(() => {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            showTestimonial(currentTestimonial);
+        }, 5000);
+        
+        // Booking Modal
+        const bookingModal = document.getElementById('bookingModal');
+        const bookNowButtons = document.querySelectorAll('#bookNowHeader, #bookNowHero, #confirmBooking, .book-service');
+        const closeModal = document.getElementById('closeModal');
+        const closeConfirmation = document.getElementById('closeConfirmation');
+        
+        // Open modal when any book now button is clicked
+        bookNowButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                bookingModal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+                
+                // If clicked from service card, pre-select that service
+                if (button.classList.contains('book-service')) {
+                    const serviceType = button.getAttribute('data-service');
+                    const packageOption = document.querySelector(`.package-option[data-package="${serviceType}"]`);
+                    
+                    if (packageOption) {
+                        document.querySelectorAll('.package-option').forEach(opt => opt.classList.remove('selected'));
+                        packageOption.classList.add('selected');
+                    }
+                }
+            });
+        });
+        
+        // Close modal
+        closeModal.addEventListener('click', () => {
+            bookingModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+        
+        closeConfirmation.addEventListener('click', () => {
+            bookingModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            resetBookingForm();
+        });
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === bookingModal) {
+                bookingModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        // Booking Form Navigation
+        const steps = document.querySelectorAll('.booking-step');
+        const progressSteps = document.querySelectorAll('.progress-step');
+        let currentStep = 1;
+        
+        function showStep(stepNumber) {
+            steps.forEach(step => step.classList.remove('active'));
+            progressSteps.forEach(step => step.classList.remove('active'));
+            
+            document.getElementById(`step${stepNumber}`).classList.add('active');
+            document.querySelector(`.progress-step[data-step="${stepNumber}"]`).classList.add('active');
+            currentStep = stepNumber;
+        }
+        
+        // Next Step 1
+        document.getElementById('nextStep1').addEventListener('click', () => {
+            showStep(2);
+            
+            // Set min date for date picker (tomorrow)
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const yyyy = tomorrow.getFullYear();
+            const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+            const dd = String(tomorrow.getDate()).padStart(2, '0');
+            document.getElementById('bookingDate').min = `${yyyy}-${mm}-${dd}`;
+            document.getElementById('bookingDate').value = `${yyyy}-${mm}-${dd}`;
+        });
+        
+        // Step 2 navigation
+        document.getElementById('prevStep2').addEventListener('click', () => showStep(1));
+        document.getElementById('nextStep2').addEventListener('click', () => {
+            if (document.getElementById('bookingDate').value && document.getElementById('bookingTime').value) {
+                showStep(3);
+            } else {
+                alert('Please select a date and time');
+            }
+        });
+        
+        // Step 3 navigation
+        document.getElementById('prevStep3').addEventListener('click', () => showStep(2));
+        document.getElementById('nextStep3').addEventListener('click', () => {
+            if (document.getElementById('customerName').value && 
+                document.getElementById('customerPhone').value && 
+                document.getElementById('customerEmail').value && 
+                document.getElementById('customerAddress').value) {
+                showStep(4);
+            } else {
+                alert('Please fill in all your details');
+            }
+        });
+        
+        // Step 4 navigation
+        document.getElementById('prevStep4').addEventListener('click', () => showStep(3));
+        
+        // Package selection
+        document.querySelectorAll('.package-option').forEach(option => {
+            option.addEventListener('click', () => {
+                document.querySelectorAll('.package-option').forEach(opt => opt.classList.remove('selected'));
+                option.classList.add('selected');
+            });
+        });
+        
+        // Payment method selection
+        document.querySelectorAll('.payment-method').forEach(method => {
+            method.addEventListener('click', () => {
+                document.querySelectorAll('.payment-method').forEach(m => m.classList.remove('selected'));
+                method.classList.add('selected');
+            });
+        });
+        
+        // Complete booking
+        document.getElementById('completeBooking').addEventListener('click', () => {
+            if (!document.getElementById('termsAgree').checked) {
+                alert('Please agree to the Terms & Conditions');
+                return;
+            }
+            
+            // Generate random booking ID
+            const bookingId = 'GH-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+            document.getElementById('bookingId').textContent = bookingId;
+            
+            showStep(5);
+            
+            // In a real application, you would send the booking data to a server here
+            const bookingData = {
+                service: document.querySelector('.package-option.selected').getAttribute('data-package'),
+                date: document.getElementById('bookingDate').value,
+                time: document.getElementById('bookingTime').value,
+                name: document.getElementById('customerName').value,
+                phone: document.getElementById('customerPhone').value,
+                email: document.getElementById('customerEmail').value,
+                address: document.getElementById('customerAddress').value,
+                payment: document.querySelector('.payment-method.selected').getAttribute('data-payment'),
+                feedbackConsent: document.getElementById('feedbackConsent').checked,
+                futureAppointment: document.getElementById('futureAppointment').checked,
+                bookingId: bookingId
+            };
+            
+            console.log('Booking submitted:', bookingData);
+            
+            // Simulate sending booking confirmation
+            setTimeout(() => {
+                // In a real app, this would trigger an email/SMS
+                console.log('Booking confirmation sent to:', bookingData.email);
+                
+                // If feedback consent is given, schedule feedback request
+                if (bookingData.feedbackConsent) {
+                    console.log('Feedback request will be sent after service completion');
+                }
+                
+                // If future appointment reminder is requested
+                if (bookingData.futureAppointment) {
+                    console.log('Next appointment reminder will be sent in 3 weeks');
+                }
+            }, 1000);
+        });
+        
+        // Reset booking form when modal is closed
+        function resetBookingForm() {
+            showStep(1);
+            document.querySelectorAll('.package-option').forEach(opt => opt.classList.remove('selected'));
+            document.querySelector('.package-option[data-package="deep-cleaning"]').classList.add('selected');
+            
+            document.querySelectorAll('.payment-method').forEach(m => m.classList.remove('selected'));
+            document.querySelector('.payment-method[data-payment="cash"]').classList.add('selected');
+            
+            document.getElementById('customerName').value = '';
+            document.getElementById('customerPhone').value = '';
+            document.getElementById('customerEmail').value = '';
+            document.getElementById('customerAddress').value = '';
+            document.getElementById('termsAgree').checked = false;
+            document.getElementById('feedbackConsent').checked = false;
+            document.getElementById('futureAppointment').checked = false;
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#') return;
+                
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Set min date for booking date field
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        const yyyy = tomorrow.getFullYear();
+        const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+        const dd = String(tomorrow.getDate()).padStart(2, '0');
+        document.getElementById('bookingDate').min = `${yyyy}-${mm}-${dd}`;
+    </script>
+</body>
+</html>
